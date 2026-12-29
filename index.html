@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тренажёр по логике — пробный экзамен</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand" id="nav-home" role="button" tabindex="0">
+        <span class="brand-mark">⊨</span>
+        <span class="brand-title">Тренажёр по логике</span>
+      </div>
+      <nav class="topbar-nav">
+        <button type="button" class="btn-link" id="btn-open-theory">Теория (7 тем)</button>
+        <button type="button" class="btn-link" id="btn-open-history">История попыток</button>
+      </nav>
+    </header>
+
+    <main id="app-main" class="main-container">
+      <!-- Экраны рендерятся динамически из app.js -->
+    </main>
+
+    <footer class="footer">
+      <span>v3.8 · Без таймера · Оценивание «всё или ничего» · Оценка по 10-балльной шкале до сотых</span>
+      <span>Сохранение прогресса и истории: локально в браузере</span>
+    </footer>
+  </div>
+
+  <!-- Классическое подключение скриптов (работает без сервера по file://) -->
+  <script src="data/utils.js"></script>
+  <script src="data/svg_helpers.js"></script>
+  <script src="data/theory.js"></script>
+  <script src="data/generators_part1.js"></script>
+  <script src="data/generators_part2.js"></script>
+  <script src="data/engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
