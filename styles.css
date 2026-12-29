@@ -1038,6 +1038,7 @@ td.num, th.num {
   color: var(--text-muted);
   font-style: italic;
   font-size: 11px;
+  white-space: nowrap;
 }
 
 .fr-prem {
